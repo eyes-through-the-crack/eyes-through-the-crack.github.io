@@ -2,7 +2,7 @@
 title: About
 ---
 
-ETTC
+Eyes through the crack.
 
 - codeforces: https://codeforces.com/profile/ETTC
 - github: https://github.com/eyes-through-the-crack/

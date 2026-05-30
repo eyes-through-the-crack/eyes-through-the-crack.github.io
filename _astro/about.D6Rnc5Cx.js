@@ -1,10 +1,10 @@
-const o=`---
+const t=`---
 title: About
 ---
 
-ETTC
+Eyes through the crack.
 
 - codeforces: https://codeforces.com/profile/ETTC
 - github: https://github.com/eyes-through-the-crack/
 - youtube: https://www.youtube.com/@eyes-through-the-crack
-`;export{o as default};
+`;export{t as default};

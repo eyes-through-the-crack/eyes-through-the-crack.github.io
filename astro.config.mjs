@@ -9,7 +9,7 @@ import tailwind from '@astrojs/tailwind';
 export default defineConfig({
   trailingSlash: 'never',
   build: { format: 'file' },
-  site: 'https://eyes-through-the-crack.github.io',
+  site: 'https://www.eyes-through-the-crack.com',
   output: 'static',
   integrations: [svelte(), tailwind()],
 

@@ -5,7 +5,7 @@ date: 2026-03-18
 tags: ["sport programming"]
 ---
 
-This is a shorter version of [this blog](https://www.eyes-through-the-crack.com/life/icpc.html).
+This is a shorter version of [this blog](https://eyes-through-the-crack.github.io/life/icpc.html).
 
 ### The Contest
 

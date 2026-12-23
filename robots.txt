@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.eyes-through-the-crack.com/sitemap.xml
+Sitemap: https://eyes-through-the-crack.github.io/sitemap.xml
